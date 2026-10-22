@@ -2,7 +2,7 @@
 
 This is the code repository for the paper "Can third- and fourth-order multipoles plus radial variation of iso-density ellipses explain the observed flux ratios in B1422+231? YES, and a lesson learned from a TNG100 lensing galaxy sample"
 
-The paper has been submitted to ApJ. The arXiv link is: https://arxiv.org/abs/2607.11559 
+The paper has been **accepted** by ApJ. The arXiv link is: https://arxiv.org/abs/2607.11559 
 
 
 Repository structure
